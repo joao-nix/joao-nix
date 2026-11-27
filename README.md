@@ -4,14 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2000&pause=500&color=FFFFFF&center=true&vCenter=true&width=600&lines=Systems+Information+Student;Developer+in+Progress;Building+Ideas+with+Code." alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <b>Transformando ideias em soluções através da tecnologia.</b>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=joao-nix&style=flat-square&color=white&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
-
 ---
 
 ### 👨‍💻 Sobre mim
@@ -60,10 +52,6 @@ Atualmente, estou focado em fortalecer minha base em programação, desenvolver 
 ---
 
 ### 🚀 Currently Building
-
-**Psycho AI — Lene**
-
-Um projeto de inteligência artificial voltado ao acolhimento emocional, com o propósito de tornar o suporte emocional mais acessível.
 
 **Nix Portfolio**
 
