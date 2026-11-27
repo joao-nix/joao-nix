@@ -1,11 +1,15 @@
 # João Felipe | Nix
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Systems+Information+Student;Developer+in+Progress;Building+Ideas+with+Code." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2000&pause=500&color=FFFFFF&center=true&vCenter=true&width=600&lines=Systems+Information+Student;Developer+in+Progress;Building+Ideas+with+Code." alt="Typing SVG" />
 </p>
 
 <p align="center">
   <b>Transformando ideias em soluções através da tecnologia.</b>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=joao-nix&style=flat-square&color=white&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 ---
@@ -47,10 +51,10 @@ Atualmente, estou focado em fortalecer minha base em programação, desenvolver 
 
 <p align="center">
   <img height="165"
-    src="https://github-stats-extended.vercel.app/api?username=joao-nix&show_icons=true&theme=transparent&hide_border=true&title_color=FFFFFF&icon_color=FFFFFF&text_color=AAAAAA&cache_seconds=20" />
+    src="https://github-stats-extended.vercel.app/api?username=joao-nix&show_icons=true&theme=transparent&hide_border=true&title_color=FFFFFF&icon_color=FFFFFF&text_color=AAAAAA&cache_seconds=0" />
 
   <img height="165"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=joao-nix&layout=compact&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=AAAAAA&cache_seconds=30" />
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=joao-nix&layout=compact&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=AAAAAA&cache_seconds=0" />
 </p>
 
 ---
